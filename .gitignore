@@ -1,0 +1,31 @@
+# Dados gerados pelo backup
+/backup-data/
+
+# Configs locais com segredos e caminhos da maquina
+/backup.conf
+/bootstrap-popos.conf
+/bootstrap-fedora.conf
+/MEGA-RECOVERYKEY.txt
+
+# Metadados locais de editor/agentes
+/.claude/
+/.vscode/
+/.idea/
+
+# Arquivos temporarios e artefatos soltos
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Backups compactados soltos, checksums e instrucoes
+*.tar
+*.tar.gz
+*.tar.xz
+*.zip
+*.sha256
+*.restore.txt
